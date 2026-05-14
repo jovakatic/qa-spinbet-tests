@@ -1,0 +1,21 @@
+{
+  "name": "qa-spinbet-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E test suite for stage.spinbet.com",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:registration": "playwright test registration",
+    "test:casino": "playwright test casino-search",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.7.0",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.4.0"
+  }
+}
